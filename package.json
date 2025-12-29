@@ -1,0 +1,12 @@
+{
+  "name": "artist-trajectory",
+  "version": "1.0.0",
+  "description": "Data-driven predictions of artist streaming trajectories based on trimmed statistical analysis",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "build": "echo 'Static site - no build needed'"
+  },
+  "keywords": ["spotify", "analytics", "data-visualization", "streaming"],
+  "author": "Emmanuel Ekundayo",
+  "license": "MIT"
+}

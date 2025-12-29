@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artist Trajectory - Spotify Streaming Analytics</title>
+    <meta name="description"
+        content="Data-driven predictions of artist streaming trajectories based on trimmed statistical analysis">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <header class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="gradient-text">Artist Trajectory</span>
+                </h1>
+                <p class="hero-subtitle">Predicting Future Streaming Success Through Statistical Analysis</p>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <div class="stat-value">100</div>
+                        <div class="stat-label">Top Artists</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">80%</div>
+                        <div class="stat-label">Data Trimmed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-value">3</div>
+                        <div class="stat-label">Key Metrics</div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section class="methodology">
+            <h2>Our Methodology</h2>
+            <div class="method-cards">
+                <div class="method-card">
+                    <h3>Trimmed Mean</h3>
+                    <p>We remove the top 10% and bottom 10% of each artist's songs to eliminate outliers and get a true
+                        average performance.</p>
+                </div>
+                <div class="method-card">
+                    <h3>Median Analysis</h3>
+                    <p>The median stream count reveals the typical song performance, unaffected by viral hits or flops.
+                    </p>
+                </div>
+                <div class="method-card">
+                    <h3>Skewness Factor</h3>
+                    <p>Measures consistency. Lower skew = more reliable hits. Higher skew = dependent on few mega-hits.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="filters">
+            <div class="filter-group">
+                <label for="search">Search Artist</label>
+                <input type="text" id="search" placeholder="Type artist name...">
+            </div>
+            <div class="filter-group">
+                <label for="trajectory-filter">Trajectory</label>
+                <select id="trajectory-filter">
+                    <option value="all">All Trajectories</option>
+                    <option value="rising-star">Rising Star</option>
+                    <option value="consistent-performer">Consistent Performer</option>
+                    <option value="hit-dependent">Hit Dependent</option>
+                    <option value="declining">Declining</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="artists-table">
+            <div class="table-container">
+                <table id="artistsTable">
+                    <thead>
+                        <tr>
+                            <th data-sort="rank">Rank</th>
+                            <th data-sort="artist">Artist</th>
+                            <th data-sort="trimmed-avg">Trimmed Avg (M)</th>
+                            <th data-sort="median">Median (M)</th>
+                            <th data-sort="skewness">Skewness</th>
+                            <th data-sort="tracks">Tracks</th>
+                            <th>Trajectory Prediction</th>
+                        </tr>
+                    </thead>
+                    <tbody id="artistsBody">
+                        <!-- Populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <footer>
+            <p>Data sourced from Kworb.net • Analysis by Artist Trajectory</p>
+            <p class="disclaimer">Predictions are based on historical streaming data and statistical analysis. Actual
+                results may vary.</p>
+            <p class="brand">Mental and technical Gymnastics done by <strong>Emmanuel Ekundayo</strong>, 2025</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
